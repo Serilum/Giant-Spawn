@@ -1,7 +1,7 @@
 package com.serilum.giantspawn;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.giantspawn.neoforge.config.IntegrateNeoForgeConfig;
 import com.serilum.giantspawn.neoforge.events.NeoForgeGiantEvent;
 import com.serilum.giantspawn.util.Reference;

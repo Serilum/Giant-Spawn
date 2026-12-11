@@ -1,9 +1,9 @@
 package com.serilum.giantspawn.events;
 
-import com.natamus.collective.functions.BlockPosFunctions;
-import com.natamus.collective.functions.ConfigFunctions;
-import com.natamus.collective.functions.HashMapFunctions;
-import com.natamus.collective.objects.IdAmount;
+import com.serilum.collective.functions.BlockPosFunctions;
+import com.serilum.collective.functions.ConfigFunctions;
+import com.serilum.collective.functions.HashMapFunctions;
+import com.serilum.collective.objects.IdAmount;
 import com.serilum.giantspawn.config.ConfigHandler;
 import com.serilum.giantspawn.util.Reference;
 import net.minecraft.core.BlockPos;

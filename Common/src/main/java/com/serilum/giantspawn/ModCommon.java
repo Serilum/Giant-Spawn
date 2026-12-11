@@ -1,7 +1,7 @@
 package com.serilum.giantspawn;
 
-import com.natamus.collective.globalcallbacks.ConfigCallback;
-import com.natamus.collective.objects.SAMObject;
+import com.serilum.collective.globalcallbacks.ConfigCallback;
+import com.serilum.collective.objects.SAMObject;
 import com.serilum.giantspawn.config.ConfigHandler;
 import com.serilum.giantspawn.util.Reference;
 import net.minecraft.world.entity.EntityTypes;

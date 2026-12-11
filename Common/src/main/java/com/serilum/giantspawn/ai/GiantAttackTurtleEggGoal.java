@@ -1,6 +1,6 @@
 package com.serilum.giantspawn.ai;
 
-import com.natamus.collective.data.GlobalVariables;
+import com.serilum.collective.data.GlobalVariables;
 
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.entity.PathfinderMob;
