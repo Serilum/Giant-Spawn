@@ -4,13 +4,12 @@
   "package": "com.serilum.giantspawn.mixin",
   "compatibilityLevel": "JAVA_17",
   "mixins": [
-  	"GiantMixin"
+  	"GiantMixin",
+  	"VillagerHostilesSensorMixin"
   ],
   "client": [
-  
   ],
   "server": [
-
   ],
   "injectors": {
     "defaultRequire": 1
