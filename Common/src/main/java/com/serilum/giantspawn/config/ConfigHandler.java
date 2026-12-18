@@ -13,6 +13,8 @@ public class ConfigHandler extends DuskConfig {
 	@Entry(min = 0, max = 1.0) public static double chanceSurfaceZombieIsGiant = 0.05;
 	@Entry public static boolean shouldBurnGiantsInDaylight = true;
 	@Entry public static boolean onlySpawnGiantOnSurface = true;
+	@Entry public static boolean preventGiantClusters = true;
+	@Entry(min = 1, max = 128) public static int giantClusterRadius = 32;
 	@Entry(min = 0, max = 20.0) public static double giantMovementSpeedModifier = 1.0;
 	@Entry(min = 0, max = 20.0) public static double giantAttackDamageModifier = 2.0;
 	@Entry(min = 0.1, max = 10.0) public static double giantMaxHealthModifier = 1.0;
@@ -22,6 +24,7 @@ public class ConfigHandler extends DuskConfig {
 	@Entry(min = 0, max = 1.0) public static double chanceGiantSpawnsWithEquipment = 0.25;
 	@Entry public static boolean preventGiantDespawning = false;
 	@Entry public static boolean giantsUseZombieSounds = true;
+	@Entry public static boolean villagersFleeFromGiants = true;
 	@Entry(registry = "item", amounts = true) public static String giantDropItems = "minecraft:rotten_flesh=4-20";
 	@Entry(registry = "dimension") public static String dimensionsToSpawnIn = "";
 	@Entry(registry = "worldgen/biome") public static String biomesToSpawnIn = "";
@@ -35,6 +38,12 @@ public class ConfigHandler extends DuskConfig {
 		));
 		configMetaData.put("onlySpawnGiantOnSurface", Arrays.asList(
 			"If enabled, a giant will only spawn on the surface."
+		));
+		configMetaData.put("preventGiantClusters", Arrays.asList(
+			"If enabled, a zombie does not turn into a giant when another giant is within 'giantClusterRadius' blocks."
+		));
+		configMetaData.put("giantClusterRadius", Arrays.asList(
+			"The range in blocks in which another giant stops a zombie from turning into a giant."
 		));
 		configMetaData.put("giantMovementSpeedModifier", Arrays.asList(
 			"The giant movement speed modifier relative to the base zombie movement speed."
@@ -62,6 +71,9 @@ public class ConfigHandler extends DuskConfig {
 		));
 		configMetaData.put("giantsUseZombieSounds", Arrays.asList(
 			"If enabled, giants make the sounds of a zombie, at a lower pitch."
+		));
+		configMetaData.put("villagersFleeFromGiants", Arrays.asList(
+			"If enabled, villagers run away from giants within 16 blocks, like they do from zombies."
 		));
 		configMetaData.put("giantDropItems", Arrays.asList(
 			"The items a giant drops when it dies, each with an amount or a range. For example: 'minecraft:rotten_flesh=4-20,minecraft:iron_ingot=1'."
